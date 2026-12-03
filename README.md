@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0031-next-permutation](https://github.com/Suweeby/leetcode-solutions/tree/master/0031-next-permutation) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Suweeby/leetcode-solutions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 ## Binary Search
 |  |
@@ -18,4 +19,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Suweeby/leetcode-solutions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+## Two Pointers
+|  |
+| ------- |
+| [0031-next-permutation](https://github.com/Suweeby/leetcode-solutions/tree/master/0031-next-permutation) |
 <!---LeetCode Topics End-->
