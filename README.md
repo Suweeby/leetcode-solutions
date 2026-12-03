@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0007-reverse-integer](https://github.com/Suweeby/leetcode-solutions/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/Suweeby/leetcode-solutions/tree/master/0009-palindrome-number) |
+| [0043-multiply-strings](https://github.com/Suweeby/leetcode-solutions/tree/master/0043-multiply-strings) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/Suweeby/leetcode-solutions/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 ## Array
 |  |
@@ -28,4 +29,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/Suweeby/leetcode-solutions/tree/master/2481-minimum-cuts-to-divide-a-circle) |
+## String
+|  |
+| ------- |
+| [0043-multiply-strings](https://github.com/Suweeby/leetcode-solutions/tree/master/0043-multiply-strings) |
+## Simulation
+|  |
+| ------- |
+| [0043-multiply-strings](https://github.com/Suweeby/leetcode-solutions/tree/master/0043-multiply-strings) |
 <!---LeetCode Topics End-->
