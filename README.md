@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0043-multiply-strings](https://github.com/Suweeby/leetcode-solutions/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/Suweeby/leetcode-solutions/tree/master/0050-powx-n) |
 | [0067-add-binary](https://github.com/Suweeby/leetcode-solutions/tree/master/0067-add-binary) |
+| [0231-power-of-two](https://github.com/Suweeby/leetcode-solutions/tree/master/0231-power-of-two) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/Suweeby/leetcode-solutions/tree/master/2481-minimum-cuts-to-divide-a-circle) |
 ## Array
 |  |
@@ -45,8 +46,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/Suweeby/leetcode-solutions/tree/master/0050-powx-n) |
+| [0231-power-of-two](https://github.com/Suweeby/leetcode-solutions/tree/master/0231-power-of-two) |
 ## Bit Manipulation
 |  |
 | ------- |
 | [0067-add-binary](https://github.com/Suweeby/leetcode-solutions/tree/master/0067-add-binary) |
+| [0231-power-of-two](https://github.com/Suweeby/leetcode-solutions/tree/master/0231-power-of-two) |
 <!---LeetCode Topics End-->
