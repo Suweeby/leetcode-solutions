@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0231-power-of-two](https://github.com/Suweeby/leetcode-solutions/tree/master/0231-power-of-two) |
 | [2413-smallest-even-multiple](https://github.com/Suweeby/leetcode-solutions/tree/master/2413-smallest-even-multiple) |
 | [2481-minimum-cuts-to-divide-a-circle](https://github.com/Suweeby/leetcode-solutions/tree/master/2481-minimum-cuts-to-divide-a-circle) |
+| [2739-total-distance-traveled](https://github.com/Suweeby/leetcode-solutions/tree/master/2739-total-distance-traveled) |
 ## Array
 |  |
 | ------- |
@@ -44,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0043-multiply-strings](https://github.com/Suweeby/leetcode-solutions/tree/master/0043-multiply-strings) |
 | [0067-add-binary](https://github.com/Suweeby/leetcode-solutions/tree/master/0067-add-binary) |
+| [2739-total-distance-traveled](https://github.com/Suweeby/leetcode-solutions/tree/master/2739-total-distance-traveled) |
 ## Recursion
 |  |
 | ------- |
