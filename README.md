@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/Suweeby/leetcode-solutions/tree/master/0009-palindrome-number) |
 | [0043-multiply-strings](https://github.com/Suweeby/leetcode-solutions/tree/master/0043-multiply-strings) |
 | [0050-powx-n](https://github.com/Suweeby/leetcode-solutions/tree/master/0050-powx-n) |
+| [0066-plus-one](https://github.com/Suweeby/leetcode-solutions/tree/master/0066-plus-one) |
 | [0067-add-binary](https://github.com/Suweeby/leetcode-solutions/tree/master/0067-add-binary) |
 | [0070-climbing-stairs](https://github.com/Suweeby/leetcode-solutions/tree/master/0070-climbing-stairs) |
 | [0231-power-of-two](https://github.com/Suweeby/leetcode-solutions/tree/master/0231-power-of-two) |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0031-next-permutation](https://github.com/Suweeby/leetcode-solutions/tree/master/0031-next-permutation) |
+| [0066-plus-one](https://github.com/Suweeby/leetcode-solutions/tree/master/0066-plus-one) |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/Suweeby/leetcode-solutions/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 ## Binary Search
 |  |
